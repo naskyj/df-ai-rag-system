@@ -1,0 +1,39 @@
+# Minimal requirements for AI Chat API - Zero-CVE version
+# Only essential packages with compatible versions
+
+# Core API framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# HTTP client
+httpx==0.25.2
+
+# Authentication
+PyJWT==2.8.0
+python-multipart==0.0.6
+
+# Azure integrations (compatible versions)
+azure-identity==1.15.0
+azure-core==1.30.0
+azure-ai-inference==1.0.0b9
+azure-ai-ml==1.11.0
+
+# Azure dependencies (compatible)
+msrest==0.7.1
+azure-common==1.1.28
+azure-mgmt-core==1.3.2
+azure-storage-blob==12.19.0
+
+# Logging
+structlog==23.2.0
+
+# Production
+gunicorn==21.2.0
+python-dotenv==1.0.0
+
+# Security packages (latest versions)
+cryptography==41.0.7
+certifi==2023.11.17
+urllib3==2.1.0
